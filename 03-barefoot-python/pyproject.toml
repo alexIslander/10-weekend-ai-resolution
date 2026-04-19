@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "barefoot-python"
+version = "0.1.0"
+description = "Modern Python starter with strict typing, validation, and tooling."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "Workspace contributor" }
+]
+dependencies = [
+  "pydantic>=2.11.0,<3.0.0",
+  "pydantic-settings>=2.9.0,<3.0.0",
+]
+
+[project.scripts]
+barefoot-python = "barefoot_python.main:main"
+
+[dependency-groups]
+dev = [
+  "mypy>=1.15.0,<2.0.0",
+  "pre-commit>=4.2.0,<5.0.0",
+  "pytest>=8.3.5,<9.0.0",
+  "pytest-cov>=6.1.1,<7.0.0",
+  "ruff>=0.11.8,<0.12.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/barefoot_python"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=barefoot_python --cov-report=term-missing"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+  "E",
+  "F",
+  "I",
+  "B",
+  "UP",
+]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = ["src"]
+packages = ["barefoot_python"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["tests.*"]
+disallow_untyped_defs = false
+

@@ -36,6 +36,13 @@ Run from `02-lit-admin-starter/`:
 - `npm run start` – local preview of the production build.
 - `npm run test` / `npm run test:watch` – Vitest coverage for the Lit shell flow.
 
+Run from `03-barefoot-python/`:
+- `devbox shell` – enter the reproducible Python shell and auto-activate `.venv`.
+- `uv sync --all-groups` – install app and dev dependencies and generate `uv.lock`.
+- `python -m barefoot_python.main` – run the minimal CLI smoke test.
+- `pytest` – run the Python test suite.
+- `ruff check .` / `ruff format --check .` / `mypy src` – run lint, format, and type checks.
+
 ## Coding Style & Naming Conventions
 - Documentation is Markdown; use ATX headings (`#`, `##`) and `-` for bullets.
 - Keep headings in sentence case and keep paragraphs short.
@@ -46,8 +53,9 @@ Run from `02-lit-admin-starter/`:
 - Per-project: e.g. DualReveal’s Playwright tests live in `00-dualreveal/tests/e2e`.
 - `01-lit-starter/tests/` uses Vitest with `jsdom` for controller and template behavior.
 - `02-lit-admin-starter/tests/` uses Vitest with `jsdom` for Lit shell rendering and login flow coverage.
+- `03-barefoot-python/tests/` uses `pytest` for typed configuration and model validation coverage.
 - Use Playwright for browser automation and keep tests flow-focused.
-- Run tests from the project directory: `npm run test`.
+- Run tests from the project directory using that project’s documented test command.
 
 ## Commit & Pull Request Guidelines
 The existing history uses short, direct messages (e.g., "Initial commit"). Continue with concise, imperative summaries (50-72 characters), and add a body when context is needed.

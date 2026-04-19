@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.16.0/.schema/devbox.schema.json",
+  "packages": [
+    "python312",
+    "uv",
+    "pre-commit"
+  ],
+  "shell": {
+    "init_hook": [
+      "if [ ! -d .venv ]; then uv venv; fi",
+      ". .venv/bin/activate",
+      "echo 'barefoot-python shell ready'"
+    ],
+    "scripts": {
+      "init": "uv sync --all-groups && pre-commit install",
+      "test": "pytest",
+      "lint": "ruff check . && ruff format --check . && mypy src",
+      "run": "python -m barefoot_python.main"
+    }
+  }
+}
