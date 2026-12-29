@@ -26,3 +26,15 @@ yarn-error.log*
 __pycache__/
 .venv/
 .pytest_cache/
+
+# Secrets (repo audit 2026-12-29, spec 3.2)
+.env
+.envrc
+
+# Build and test output
+target/
+00-dualreveal/test-results/
+
+# Tool state
+.playwright-mcp/
+.claude/

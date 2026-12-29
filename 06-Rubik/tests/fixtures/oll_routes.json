@@ -38,7 +38,7 @@
   },
   {
    "oll": 21,
-   "name": "OCLL1 (H-Shape)",
+   "name": "OCLL1 (Double Headlights)",
    "image": "img/friedrich-oll-12.png",
    "href": "https://alg.cubing.net/?puzzle=3x3x3&setup=z2%20R%20U%20R%27%20U%20R%20U%27%20R%27%20U%20R%20U2%20R%27&alg=R%20U2%20R%27%20U%27%20R%20U%27%20R%27%20R%20U2%20R%27%20U%27%20R%20U%27%20R%27&type=alg",
    "steps": 2,
@@ -90,7 +90,7 @@
   },
   {
    "oll": 24,
-   "name": "OCLL4 (T-Shape)",
+   "name": "OCLL4 (Hammerhead)",
    "image": "img/friedrich-oll-13.png",
    "href": "https://alg.cubing.net/?puzzle=3x3x3&setup=z2%20F%20R%27%20F%27%20r%20U%20R%20U%27%20r%27&alg=R%20U%20R%27%20U%20R%20U2%20R%27%20U%27%20R%20U2%20R%27%20U%27%20R%20U%27%20R%27&type=alg",
    "steps": 2,

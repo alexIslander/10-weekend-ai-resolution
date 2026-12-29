@@ -1,0 +1,4 @@
+# Confirmed false positives (repo audit ticket 03, 2026-12-29): the value is only the
+# public JWT header {"alg":"HS256","typ":"JWT"} followed by an ellipsis, no payload or signature.
+3776fbbbddb708fabbdcca60be2d8fefbde5357d:05-MyLifeOps/refactoring.md:generic-api-key:119
+3776fbbbddb708fabbdcca60be2d8fefbde5357d:05-MyLifeOps/sliceing-and-connection.md:generic-api-key:116
