@@ -38,3 +38,6 @@ target/
 # Tool state
 .playwright-mcp/
 .claude/
+
+# Own repo alexIslander/my-life-ops (repo audit ticket 43)
+05-MyLifeOps/
